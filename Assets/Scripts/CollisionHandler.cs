@@ -1,8 +1,10 @@
+using Unity.Mathematics;
 using UnityEngine;
 
 public class CollisionHandler : MonoBehaviour
 {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
+    [SerializeField] GameObject shipDestoryVFX;
     void Start()
     {
         
@@ -16,7 +18,9 @@ public class CollisionHandler : MonoBehaviour
 
     void OnTriggerEnter(Collider other)
     {
-        Debug.Log($"Hit {other.name}");
+        // Debug.Log($"Hit {other.name}");
+        Instantiate(shipDestoryVFX, transform.position, Quaternion.identity);
+        Destroy(this.gameObject);
 
     }
 }
