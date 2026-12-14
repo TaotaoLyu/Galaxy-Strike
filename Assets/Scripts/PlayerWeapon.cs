@@ -27,7 +27,7 @@ public class PlayerWeapon : MonoBehaviour
     void OnFire(InputValue inputvalue)
     {
         isFiring = inputvalue.isPressed;
-        UnityEngine.Debug.Log(isFiring);
+        // UnityEngine.Debug.Log(isFiring);
 
     }
 

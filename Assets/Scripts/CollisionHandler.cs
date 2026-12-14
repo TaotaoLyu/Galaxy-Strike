@@ -7,7 +7,7 @@ public class CollisionHandler : MonoBehaviour
     [SerializeField] GameObject shipDestoryVFX;
     void Start()
     {
-        
+        // Debug.Log("start");
     }
 
     // Update is called once per frame
@@ -18,6 +18,7 @@ public class CollisionHandler : MonoBehaviour
 
     void OnTriggerEnter(Collider other)
     {
+        // Debug.Log("OnTriggerEnter");
         // Debug.Log($"Hit {other.name}");
         Instantiate(shipDestoryVFX, transform.position, Quaternion.identity);
         Destroy(this.gameObject);
