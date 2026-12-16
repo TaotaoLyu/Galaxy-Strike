@@ -7,6 +7,12 @@ public class Enemy : MonoBehaviour
     [SerializeField] int score=10;
 
     ScoreBoard scoreBoard;
+    public void Configure(int hits, int points)
+    {
+        hitPoint = Mathf.Max(1, hits);
+        score = points;
+    }
+
     void Start() 
     {
         // scoreBoard=FindAnyObjectByType<ScoreBoard>();   

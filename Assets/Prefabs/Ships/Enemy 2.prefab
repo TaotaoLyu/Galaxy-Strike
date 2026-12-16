@@ -115,6 +115,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
   destoryedShipVFX: {fileID: 6018226567979762608, guid: 0e00f47e312c28c469c413fe1abaa3ec, type: 3}
+  hitPoint: 2
+  score: 10
 --- !u!4 &2181734285303337492 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: c895dc358a484fb4e945be283883966f, type: 3}
