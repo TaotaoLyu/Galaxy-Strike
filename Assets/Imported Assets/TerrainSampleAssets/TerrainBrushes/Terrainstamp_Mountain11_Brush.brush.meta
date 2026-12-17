@@ -1,11 +1,5 @@
 fileFormatVersion: 2
 guid: 3a23908d07382b448b4dbd8adef2c4a0
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 11400000
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 145808
@@ -13,3 +7,9 @@ AssetOrigin:
   packageVersion: 2.1.0
   assetPath: Assets/TerrainSampleAssets/TerrainBrushes/Terrainstamp_Mountain11_Brush.brush
   uploadId: 998046
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,11 +1,5 @@
 fileFormatVersion: 2
 guid: 52ed55fadd8d2b34cb0f9f08adb04a84
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 11400000
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 145808
@@ -13,3 +7,9 @@ AssetOrigin:
   packageVersion: 2.1.0
   assetPath: Assets/TerrainSampleAssets/TerrainBrushes/Terrainstamp_Island01_Brush.brush
   uploadId: 998046
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

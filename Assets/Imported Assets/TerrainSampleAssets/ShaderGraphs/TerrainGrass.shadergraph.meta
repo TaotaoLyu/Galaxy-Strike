@@ -1,5 +1,12 @@
 fileFormatVersion: 2
 guid: dfa3b96612ed4df4a97b7fd06217ba23
+AssetOrigin:
+  serializedVersion: 1
+  productId: 145808
+  packageName: Terrain Asset Pack | Terrain Sample
+  packageVersion: 2.1.0
+  assetPath: Assets/TerrainSampleAssets/ShaderGraphs/TerrainGrass.shadergraph
+  uploadId: 998046
 ScriptedImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -8,10 +15,13 @@ ScriptedImporter:
   assetBundleName: 
   assetBundleVariant: 
   script: {fileID: 11500000, guid: 625f186215c104763be7675aa2d941aa, type: 3}
-AssetOrigin:
-  serializedVersion: 1
-  productId: 145808
-  packageName: Terrain Asset Pack | Terrain Sample
-  packageVersion: 2.1.0
-  assetPath: Assets/TerrainSampleAssets/ShaderGraphs/TerrainGrass.shadergraph
-  uploadId: 998046
+  useAsTemplate: 0
+  exposeTemplateAsShader: 0
+  indexedData: {fileID: -3424247175808206760, guid: dfa3b96612ed4df4a97b7fd06217ba23, type: 3}
+  template:
+    name: 
+    category: 
+    description: 
+    icon: {instanceID: 0}
+    thumbnail: {instanceID: 0}
+    order: 0

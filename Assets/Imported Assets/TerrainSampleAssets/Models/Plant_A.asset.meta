@@ -1,11 +1,5 @@
 fileFormatVersion: 2
 guid: d427b65f0342fe84fa77dabe420757ee
-NativeFormatImporter:
-  externalObjects: {}
-  mainObjectFileID: 4300000
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 145808
@@ -13,3 +7,9 @@ AssetOrigin:
   packageVersion: 2.1.0
   assetPath: Assets/TerrainSampleAssets/Models/Plant_A.asset
   uploadId: 998046
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 4300000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

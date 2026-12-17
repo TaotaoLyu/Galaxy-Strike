@@ -1,10 +1,5 @@
 fileFormatVersion: 2
 guid: 054bf5cf244ff2e4083cbf8eca205cf0
-PrefabImporter:
-  externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 145808
@@ -12,3 +7,8 @@ AssetOrigin:
   packageVersion: 2.1.0
   assetPath: Assets/TerrainSampleAssets/Prefabs/BushDry_B.prefab
   uploadId: 998046
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

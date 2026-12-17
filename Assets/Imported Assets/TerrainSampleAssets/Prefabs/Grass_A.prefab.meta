@@ -1,10 +1,5 @@
 fileFormatVersion: 2
 guid: 4e6885e0d11bd224fa27617a4657c329
-PrefabImporter:
-  externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
   productId: 145808
@@ -12,3 +7,8 @@ AssetOrigin:
   packageVersion: 2.1.0
   assetPath: Assets/TerrainSampleAssets/Prefabs/Grass_A.prefab
   uploadId: 998046
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
